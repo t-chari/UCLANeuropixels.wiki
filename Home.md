@@ -2,7 +2,6 @@
 
 ## Resources for UCLA Spring/Summer Workshop 2023
 
-Curriculum for Workshop:
 ###### [Spring/Summer 2023 Workshop Curriculum](https://docs.google.com/document/d/1vHBMfQ_YetYi4kRHLT9D0eP9_XXPt5iAIlcO5UpLRSM/edit?usp=sharing)
 
 **Meeting 1: General Design of Neuropixels**
