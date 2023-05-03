@@ -1,6 +1,6 @@
 # Welcome to the UCLA Neuropixels wiki!
 
-## Resources for UCLA Spring/Summer Workshop 2023
+## Resources from UCLA Spring/Summer Workshop 2023
 
 ###### [Spring/Summer 2023 Workshop Curriculum](https://docs.google.com/document/d/1vHBMfQ_YetYi4kRHLT9D0eP9_XXPt5iAIlcO5UpLRSM/edit?usp=sharing)
 
