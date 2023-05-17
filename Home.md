@@ -9,3 +9,7 @@
 ###### [General Design of Neuropixels slides](https://drive.google.com/file/d/15Njt4pH7mlBh5ZjDZcm0CkV4PwfIQReD/view?usp=sharing)
 
 ###### [Chip Sorting](https://ieeexplore.ieee.org/document/10067264)
+
+**Meeting 2: Shank Trajectory and Planning**
+
+###### [Shank Trajectory and Planning slides](https://docs.google.com/presentation/d/1ozGnn0D6Md_AB-saxgu2LzFtH-Tv2pMS/edit?usp=share_link&ouid=108356661297386690801&rtpof=true&sd=true)
