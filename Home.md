@@ -13,3 +13,7 @@
 **Meeting 2: Shank Trajectory and Planning**
 
 ###### [Shank Trajectory and Planning slides](https://docs.google.com/presentation/d/1ozGnn0D6Md_AB-saxgu2LzFtH-Tv2pMS/edit?usp=share_link&ouid=108356661297386690801&rtpof=true&sd=true)
+
+**Meeting 3: Chronic Neuropixels Implants**
+
+###### [Chronic Neuropixels Implants slides](https://docs.google.com/presentation/d/1SXDmgA369nebZnWsgqNz4R8n_SXRF53SdLMc5X1k9XM/edit?usp=sharing)
