@@ -20,6 +20,4 @@
 
 **Meeting 4: Acute Neuropixels Implants**
 
-###### [Acute Neuropixels Implants slides](**Meeting 3: Chronic Neuropixels Implants**
-
-###### [Chronic Neuropixels Implants slides](https://docs.google.com/presentation/d/1SXDmgA369nebZnWsgqNz4R8n_SXRF53SdLMc5X1k9XM/edit?usp=sharing)
+###### [Acute Neuropixels Implants slides](https://docs.google.com/presentation/d/1SXDmgA369nebZnWsgqNz4R8n_SXRF53SdLMc5X1k9XM/edit?usp=sharing)
