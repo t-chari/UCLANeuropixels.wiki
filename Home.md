@@ -24,6 +24,4 @@
 
 **Meeting 5: Histology and Brain Alignment**
 
-###### [Histology and Brain Alignment slides](**Meeting 4: Acute Neuropixels Implants**
-
-###### [Acute Neuropixels Implants slides](https://drive.google.com/file/d/1CVuAptP3-S4O5Azr_Ijm5b-RbQUubv3_/view?usp=sharing))
+###### [Histology and Brain Alignment slides](https://docs.google.com/presentation/d/1o2ij_B-6Q6kD76789zWjeC7t7BP3lVIS/edit?usp=sharing&ouid=108356661297386690801&rtpof=true&sd=true)
