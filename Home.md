@@ -27,3 +27,18 @@
 ###### [Histology and Brain Alignment slides](https://docs.google.com/presentation/d/1o2ij_B-6Q6kD76789zWjeC7t7BP3lVIS/edit?usp=sharing&ouid=108356661297386690801&rtpof=true&sd=true)
 
 ###### [IBL Reproducible Electrophysiology](https://docs.google.com/presentation/d/1Z2uwOchfy4X94eNKr1aOpBPBYnMeoP3m/edit?usp=sharing&ouid=108356661297386690801&rtpof=true&sd=true)
+
+**Meeting 6: Data Acquisition from Neuropixels**
+
+###### [SpikeGLX slides](https://docs.google.com/presentation/d/1cPneNY8Z8sFU6mK62SC98xCuhl6322mK/edit?usp=drive_link&ouid=108356661297386690801&rtpof=true&sd=true)
+
+**Meeting 7: Spike-Sorting Neuropixels Data**
+
+###### [Spike-Sorting slides](https://docs.google.com/presentation/d/1q8BoRdSGZgWguUh-z0PUmdEUGLspNgVc/edit?usp=drive_link&ouid=108356661297386690801&rtpof=true&sd=true)
+
+**Meeting 8: Post-processing and Quality Metrics **
+
+###### [Post-processing and Quality Metrics slides](https://docs.google.com/presentation/d/15iUtuucNwGKXvIu7RH6DgCVphywyrVsodS4Ihk4QKjM/edit?usp=drive_link)
+
+
+
