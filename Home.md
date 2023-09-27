@@ -36,7 +36,7 @@
 
 ###### [Spike-Sorting slides](https://docs.google.com/presentation/d/1q8BoRdSGZgWguUh-z0PUmdEUGLspNgVc/edit?usp=drive_link&ouid=108356661297386690801&rtpof=true&sd=true)
 
-**Meeting 8: Post-processing and Quality Metrics **
+**Meeting 8: Post-processing and Quality Metrics**
 
 ###### [Post-processing and Quality Metrics slides](https://docs.google.com/presentation/d/15iUtuucNwGKXvIu7RH6DgCVphywyrVsodS4Ihk4QKjM/edit?usp=drive_link)
 
